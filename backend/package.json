@@ -59,7 +59,7 @@
     "socket.io": "^4.7.2",
     "uuid": "^9.0.0",
     "winston": "^3.10.0",
-    "ws": "^8.13.0"
+    "ws": "^8.21.0"
   },
   "devDependencies": {
     "eslint": "^8.44.0",
